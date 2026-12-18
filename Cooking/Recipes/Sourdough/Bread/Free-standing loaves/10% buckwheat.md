@@ -39,7 +39,7 @@ window.onerror = function (message, source, lineno, colno, error) {
 
 ## Ingredients
 
-###### 1
+###### 1.16
 ###### Scale
 ###### 344/(418+55) = 0.73
 ###### Calculate
@@ -59,7 +59,7 @@ window.onerror = function (message, source, lineno, colno, error) {
 | [[Flours\|Whole buckwheat flour]]                                                | 62          |           |     |                                                                                                           |
 |                                                                                  |             |           |     |                                                                                                           |
 | **--- 3. Add the LM + salt after autolyze, mix until starts strengthening. ---** |             |           |     |                                                                                                           |
-| [[0 Sourdough starter bacteria and temperatures\|Sourdough starter (100%)]]                            | 140         |           |     | <br><br>                                                                                                  |
+| [[0 Sourdough starter bacteria and temperatures\|Sourdough starter (100%)]]      | 140         |           |     | <br><br>                                                                                                  |
 | Sea salt (add in the very end)                                                   | 13          |           |     |                                                                                                           |
 |                                                                                  |             |           |     |                                                                                                           |
 | **--- 4. Add buckwheat-malt scald gradually ---**                                |             |           |     |                                                                                                           |
@@ -70,10 +70,10 @@ window.onerror = function (message, source, lineno, colno, error) {
 | **Overall weight**                                                               |             |           |     |                                                                                                           |
 |                                                                                  |             |           |     |                                                                                                           |
 |                                                                                  |             |           |     |                                                                                                           |
-| **Levain** 100%:                                                                 |             |           |     |                                                                                                           |
-| Sourdough starter (100%)                                                         | 30          |           |     |                                                                                                           |
-| Cuoco flour                                                                      | 60          |           |     |                                                                                                           |
-| Water                                                                            | 60          |           |     |                                                                                                           |
+| **Levain** 100% at 25 for 12h:                                                   |             |           |     |                                                                                                           |
+| Sourdough starter (100%)                                                         | 12          |           |     |                                                                                                           |
+| Cuoco flour                                                                      | 72          |           |     |                                                                                                           |
+| Water                                                                            | 72          |           |     |                                                                                                           |
 |                                                                                  |             |           |     |                                                                                                           |
 | **Overall hydration**                                                            |             |           |     |                                                                                                           |
 | **Overall weight**                                                               |             |           |     |                                                                                                           |
